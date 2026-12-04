@@ -27,4 +27,4 @@ This project is ready for local development and launch checks.
 .\.venv\Scripts\python.exe -m uvicorn main:app --reload --port 5500
 
 ## 4) open the frontend run 
-npm dev run 
+npm run dev
